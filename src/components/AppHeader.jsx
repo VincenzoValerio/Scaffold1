@@ -2,15 +2,22 @@ import Logo from "./Logo";
 
 export default function AppHeader() {
 
-    const LinksLabels = [
-        "Home",
-        "Prodotti",
-        "Chi Siamo",
-        "Contatti",
-    ]
+    // const LinksLabels = [
+    //     "Home",
+    //     "Prodotti",
+    //     "Chi Siamo",
+    //     "Contatti",
+    // ]
 
-    const links = LinksLabels.map((elemento, i) => {
-        return <li key={i}><a href="#">{elemento}</a></li>
+    const linksObjects = [
+        { id: 1, text: 'Home', url: '#', current: true },
+        { id: 2, text: 'Prodotti', url: '/prodotti', current: false },
+        { id: 3, text: 'Chi Siamo', url: '/about', current: false },
+        { id: 4, text: 'Contatti', url: '/contatti', current: false },
+    ];
+
+    const links = linksObjects.map(elemento => {
+        return <li key={elemento.id}><a href="#">{elemento.text}</a></li>
     })
 
     return (
