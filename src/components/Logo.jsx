@@ -38,11 +38,17 @@ export default function Logo(props) {
 
             {/* { sottotesto ? <p className="sottotesto">{sottotesto}</p> : <p className="sottotesto">Testo mancante!</p> } */}
 
-            <p className="sottotesto">
-                {/* 👇 conditional rendering corto circuito TERNARIO */}
-                {/* {sottotesto ? sottotesto : messaggioAlternativo} */}
 
-                {/* 👇 conditional rendering corto circuito OR */}
+            {/* 👇 conditional rendering corto circuito TERNARIO */}
+            {/* <p className="sottotesto">
+                {sottotesto ? sottotesto : messaggioAlternativo}
+            </p> */}
+            {/* 👇 conditional rendering corto circuito OR */}
+
+            {/* 👇 dopo valutazione if in alto */}
+            {/* {elementoInBasso} */}
+
+            <p className="sottotesto">
                 {sottotesto || messaggioAlternativo}
             </p>
 
