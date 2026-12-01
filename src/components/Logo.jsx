@@ -11,16 +11,23 @@ export default function Logo(props) {
     const slogan = props.slogan /* "Molisana, pasta sana!" */
     const sottotesto = props.sottotesto
 
-    const isLogged = false
+    // const isLogged = false
 
     // const condizione = true // const per conditional rendering corto circuito AND
 
     const messaggioAlternativo = "Testo mancante!"
 
+    // let elementoInBasso = null
+    // if (sottotesto) {
+    //     elementoInBasso = <p>{sottotesto}</p>
+    // } else {
+    //     elementoInBasso = <p>{messaggioAlternativo}</p>
+    // }
+
     return (
         <figure>
             {/* 👇 conditional rendering corto circuito AND */}
-            {isLogged && <p> Benvenuto, Utente!</p>}
+            {/* {isLogged && <p> Benvenuto, Utente!</p>} */}
 
             <img src="/logo.png" alt="Logo" />
             <p className="prova" style={stile}>{props.slogan}</p>
