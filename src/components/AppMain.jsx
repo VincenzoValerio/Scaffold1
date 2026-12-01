@@ -148,6 +148,12 @@ export default function AppMain() {
         },
     ]
 
+    // const fettuccine = products[1]
+    const pastaNonEsistente = {
+        title: "pasta spaziale",
+        src: "https://www.sinonimi-contrari.it/includes/images/sharers/sinonimi-di-prova.png"
+    }
+
     return (
         <main>
             <section id="products">
@@ -162,7 +168,21 @@ export default function AppMain() {
                         </div>
                     )} */}
 
-                    {bestSellers.map(prodotto => <ProductCard key={prodotto.id} item={prodotto} />)}
+                    {/* {bestSellers.map(prodotto =>
+                        <ProductCard key={prodotto.id} item={prodotto} />
+                    )} */}
+
+                    {/* <ProductCard item={products[3]} />
+                    <ProductCard item={products[3]} />
+                    <ProductCard item={products[3]} />
+                    <ProductCard item={products[3]} /> */}
+
+                    {/* <ProductCard item={fettuccine} />
+                    <ProductCard item={fettuccine} />
+                    <ProductCard item={fettuccine} />
+                    <ProductCard item={fettuccine} /> */}
+
+                    <ProductCard item={pastaNonEsistente} />
 
                 </div>
 
@@ -176,7 +196,9 @@ export default function AppMain() {
                         </div>
                     )} */}
 
-                    {products.map(prodotto => <ProductCard key={prodotto.id} item={prodotto} />)}
+                    {products.map(prodotto =>
+                        <ProductCard key={prodotto.id} item={prodotto} />
+                    )}
 
                 </div>
             </section>

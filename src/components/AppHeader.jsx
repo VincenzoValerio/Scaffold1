@@ -23,7 +23,7 @@ export default function AppHeader() {
 
     return (
         <header>
-            <Logo />
+            <Logo slogan="titolone" sottotesto="testo corsivo" />
             <nav>
                 <ul>
                     {links}
